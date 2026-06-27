@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+# capture outputs land in /tmp by default; ignore any that get dropped locally
+*.png
+!docs/**/*.png
