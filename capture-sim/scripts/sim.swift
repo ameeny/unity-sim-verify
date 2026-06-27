@@ -1,4 +1,6 @@
 // unity-sim-verify — Unity Editor window control (macOS).
+// Copyright 2026 Ameen Yarkhan. Licensed under the Apache License, Version 2.0.
+// See LICENSE and NOTICE at the repository root.
 // Subcommands: winid | bounds | activate | tap <fracX> <fracY> [--single]
 // Window capture itself is done by the bash wrapper (screencapture). This handles
 // window lookup, app activation, and real synthetic clicks. Resolution-independent

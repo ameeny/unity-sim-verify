@@ -1,0 +1,10 @@
+unity-sim-verify
+Copyright 2026 Ameen Yarkhan
+
+This product includes software developed by Ameen Yarkhan — a macOS Claude Code
+skill for visually verifying Unity changes by screenshotting the Game/Device-
+Simulator view and clicking through the UI with OS-level taps.
+
+Licensed under the Apache License, Version 2.0. If you use, redistribute, or
+build on this software, you must retain this attribution notice (see the
+NOTICE clause, Section 4(d), of the Apache License 2.0).

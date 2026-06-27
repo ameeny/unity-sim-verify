@@ -92,4 +92,8 @@ so they must be killed.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+**Apache License 2.0** — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+You may use, modify, and redistribute this (including commercially), but you
+**must retain the attribution notice** in [NOTICE](NOTICE) when you redistribute
+or build on it, and state any changes you made. (Per Apache 2.0 §4.)

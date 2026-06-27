@@ -1,5 +1,7 @@
 #!/bin/bash
 # unity-sim-verify — Unity Simulator capture & control helper.
+# Copyright 2026 Ameen Yarkhan. Licensed under the Apache License, Version 2.0.
+# See LICENSE and NOTICE at the repository root.
 # macOS only; OS-level, so it never touches Unity's main thread.
 #
 #   capture-sim.sh winid                 -> print the Unity editor window id
